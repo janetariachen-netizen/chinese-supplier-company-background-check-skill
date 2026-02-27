@@ -1,0 +1,4 @@
+interface:
+  display_name: "Company Background Check"
+  short_description: "Background-check companies for overseas promotion signals"
+  default_prompt: "Use $company-background-overseas-check to background-check these company names and score overseas promotion evidence."

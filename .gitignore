@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+*.log
+*.tmp
+*.swp
+*.swo
+*.csv
+*.json
+!examples/*.csv
+!examples/*.json
